@@ -4,7 +4,7 @@
 Learning Nodejs/Angular; Setting up the required materials for our PC to run the project.
 
 ## Week 2
-To be announced.. 
+Devised a plan to figure out the needed libraries for User Authentication. 
 
 ## Week 3
 
